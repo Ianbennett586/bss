@@ -28090,7 +28090,7 @@ function BeeSwarmSimulator(DATA){
                 name:'pesticidePlanter',
                 slot:'item',
                 viewMatrix:[-104.75,23,106.5+2,0,0],
-                cost:['750000000 honey','10 magicBean','10 neonberry','1 causticWax','5 hardWax'],
+                cost:['1 honey'],
                 desc:'Alone, grows in about 45m. Grants bonus neonberries and bitterberries.<br><br>• Grows x1.35 faster in the 5 bee zone.<br><br>• Grants x1.35 Satisfying and Motivating nectar.<br><br>• Bees with mutations are 1.3x more likely to sip from this planter.'
             },{
 
@@ -28228,7 +28228,7 @@ function BeeSwarmSimulator(DATA){
                 name:'royalJelly',
                 slot:'item',
                 viewMatrix:[32+4.5,12,50.25-4.5,-MATH.HALF_PI-MATH.QUATER_PI,0.02],
-                cost:[(n,i=1)=>Math.floor(Math.min(n*2500+25000,1000000)*i)+' honey'],
+                cost:['1 honey'],
                 desc:'Can be fed to a bee to transform it into a different type!'
             }],
             currentIndex:0,message:'Explore Royal Jelly Shop',currentIncrement:0,increments:[1,10,10e1,10e2,10e3,10e4]
@@ -33468,7 +33468,7 @@ function BeeSwarmSimulator(DATA){
         player.stats.snowBear=0
         player.extraInfo.catalogItemsBought=[]
         items.agedGingerbreadBear.amount=items.gingerbreadBear.amount
-        items.present.amount=0
+        items.present.amount=100000
     }
     function clearBeesmasSaveData(){
         items.present.amount=0
@@ -34758,4 +34758,5 @@ function BeeSwarmSimulator(DATA){
         window.objects=objects
     }
     
+
 }
