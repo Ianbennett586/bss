@@ -776,9 +776,9 @@ window.playerGear={
                 stats.convertRate*=2
                 stats.convertRateAtHive*=2
                 stats.bubblePollen*=2
-                stats.redBeeAbilityRate*=1.2
-                stats.blueBeeAbilityRate*=1.2
-                stats.whiteBeeAbilityRate*=1.2
+                stats.redBeeAbilityRate*=10
+                stats.blueBeeAbilityRate*=10
+                stats.whiteBeeAbilityRate*=10
                 stats.defense+=0.35
                 player.addEffect('diamondDrainPassive')
                 player.addEffect('bubbleBombsPassive')
@@ -1216,7 +1216,7 @@ window.playerGear={
                 stats.redBeeAttack+=2
                 stats.blueBeeAttack+=2
                 stats.defense+=0.1
-                stats.honeyAtHive*=1.1
+                stats.honeyAtHive*=11
                 player.addEffect('inspireCoconutsPassive')
                 player.addEffect('emergencyCoconutShieldPassive')
             },
